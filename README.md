@@ -1,7 +1,3 @@
-# [Peer review video link](https://falmouthac-my.sharepoint.com/:v:/g/personal/ls330561_falmouth_ac_uk/IQD4pVbu0oA5Sobfcc53IfV0Ae7t8sCuL97Xa-e2HATRL4U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vo2ive)
-
-link just in case the hyperlink doesn't work: https://falmouthac-my.sharepoint.com/:v:/g/personal/ls330561_falmouth_ac_uk/IQD4pVbu0oA5Sobfcc53IfV0Ae7t8sCuL97Xa-e2HATRL4U?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vo2ive
-
 # GAM102 in-engine diorama
 ## Recreate a rough imitation of an existing game mechanic.
 ### Persona miniboss fight recreation
